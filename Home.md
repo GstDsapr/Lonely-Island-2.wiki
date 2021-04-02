@@ -1,1 +1,2 @@
-Welcome to the Lonely-Island-2 wiki!
+# 天空孤岛2 Wiki
+点击右侧目录查看内容
